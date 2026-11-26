@@ -53,14 +53,6 @@
       #include "bernelius/behaviors.dtsi"
     };
 
-    combos {
-      #include "bernelius/combos.dtsi"
-    };
-
-    macros {
-        #include "bernelius/macros.dtsi"
-    };
-
     //left-most key on lower row is for an encoder (not currently present on board)
 
 

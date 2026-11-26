@@ -15,7 +15,6 @@
             quick-tap-ms = <QUICK_TAP_MS>; \
             display-name = "Layer-Tap"
 
-
 num_word {
     continue-list = <LEFT RIGHT UP DOWN N1 N2 N3 N4 N5 N6 N7 N8 N9 N0 BSPC DEL DOT PLUS MINUS STAR SLASH SPACE>;
 };
@@ -39,15 +38,32 @@ lt_sl: layer_tap_sticky_layer {
     bindings = <&mo>, <&sl>;
 };
 
+lt_raw: layer_tap_raw {
+    MY_LT_CONFIG;
+    bindings = <&mo>, <&kp>;
+};
+
 lt_w: layer_tap_w {
     MY_LT_CONFIG;
     bindings = <&mo>, <&ak_w>;
     hold-trigger-key-positions = <RIGHT_HAND_KEYS THUMBS>;
 };
 
+lt_v: layer_tap_v {
+    MY_LT_CONFIG;
+    bindings = <&mo>, <&ak_v>;
+    hold-trigger-key-positions = <RIGHT_HAND_KEYS THUMBS>;
+};
+
 lt_y: layer_tap_y {
     MY_LT_CONFIG;
     bindings = <&mo>, <&ak_y>;
+    hold-trigger-key-positions = <LEFT_HAND_KEYS THUMBS>;
+};
+
+lt_b: layer_tap_b {
+    MY_LT_CONFIG;
+    bindings = <&mo>, <&ak_b>;
     hold-trigger-key-positions = <LEFT_HAND_KEYS THUMBS>;
 };
 
